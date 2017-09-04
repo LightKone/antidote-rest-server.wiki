@@ -1,0 +1,62 @@
+# A Simple Quick Start Guide
+
+This tutorial will help you start from scratch to interact with a containerized [Docker](http://docker.com) image of [Antidote DB](http://syncfree.github.io/antidote/).
+
+## Prerequisites
+
+This section summarizes the required software/versions to complete the tutorial successfully.
+
+### Operating System and OS packages
+I'll just deal with Linux (Debian) and macOS here. Feel free to extend the document to Windows platforms or other distros.
+
+In Linux distros, it's **strongly recommended** to install the `build-essential` package.
+
+We will also need `git` and `curl`. On Linux, just install directly from repos (`apt-get install git curl`). On macOS just install XCode and its command line tools, or from [Homebrew](https://brew.sh)
+
+To do HTTP requests, we'll use `curl`.
+
+### Docker
+
+We will use Docker to simplify the deployment of an AntidoteDB instance.
+
+To download Docker, go to the [Docker website](http://docker.com).
+
+I did this tutorial using the Community Edition, version 17.06.
+
+### NodeJS / NPM
+
+The REST Server is a NodeJS server application. To get NodeJS, go to the [NodeJS Website](https://nodejs.org/).
+
+It ***should*** work with NodeJS version 5 or later, and NPM versions 3 or later. I did this tutorial using NodeJS version 8.4.0, and NPM version 5.3.0.
+
+#### NodeJS packages
+
+We will need to install a few extra packages from NodeJS in order to run the Antidote REST Server.
+
+- CoffeeScript: `npm install -g coffeescript`
+- IcedCoffeeScript: `$ npm i iced-coffee-script`
+
+## Getting a AntidoteDB Docker Image
+
+We will just steal the stuff from [Deepthi's Antidote Java Tutorial](https://github.com/SyncFree/antidote-java-tutorial):
+```
+$ git clone https://github.com/SyncFree/antidote-java-tutorial.git
+$ cd antidote-java-tutorial/setup
+$ ./start_antidote.sh
+$ cd ../..
+```
+This should download a Docker image with AntidoteDB, start two instances and automatically configure them as a tiny cluster.
+The AntidoteDB instances `antidote1` and `antidote2` will run on ports `8087` and `8088`, respectively.
+
+## Installing and Running the Antidote REST Server
+
+You can [install the server directly from NPM](https://www.npmjs.com/package/antidote-rest-server).
+
+`$ npm install -g antidote-rest-server`
+
+To run the Antidote REST Server, just enter:
+
+`$ antidote-rest-server`
+
+## Interacting with Antidote via REST
+
