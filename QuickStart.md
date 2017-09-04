@@ -31,7 +31,7 @@ It ***should*** work with NodeJS version 5 or later, and NPM versions 3 or later
 
 We will need to install a few extra packages from NodeJS in order to run the Antidote REST Server.
 
-- IcedCoffeeScript: `$ npm i iced-coffee-script`
+- IcedCoffeeScript: `$ npm i -g iced-coffee-script`
 
 ## Getting a AntidoteDB Docker Image
 
