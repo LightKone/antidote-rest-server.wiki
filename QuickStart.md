@@ -11,9 +11,7 @@ I'll just deal with Linux (Debian) and macOS here. Feel free to extend the docum
 
 In Linux distros, it's **strongly recommended** to install the `build-essential` package.
 
-We will also need `git` and `curl`. On Linux, just install directly from repos (`apt-get install git curl`). On macOS just install XCode and its command line tools, or from [Homebrew](https://brew.sh)
-
-To do HTTP requests, we'll use `curl`.
+We will also need `git` and `curl`. On Linux, just install directly from repos (`apt-get install git curl`). On macOS just install XCode and its command line tools, or from [Homebrew](https://brew.sh).
 
 ### Docker
 
