@@ -60,3 +60,62 @@ To run the Antidote REST Server, just enter:
 
 ## Interacting with Antidote via REST
 
+### Counters
+
+Let's say we want to increment the counter `mycounter` in the bucket `testbucket`:
+```
+$ curl localhost:3000/counter/increment/testbucket/mycounter
+ok
+```
+
+To see what is its current value
+```
+$ curl localhost:3000/counter/read/testbucket/mycounter
+1
+```
+
+We can increment by a different amount. Let's say, `10`:
+
+```
+$ curl localhost:3000/counter/increment/testbucket/mycounter/10
+ok
+$ curl localhost:3000/counter/read/testbucket/mycounter
+11
+```
+
+We can decrement by specifying a negative amount:
+
+```
+$ curl localhost:3000/counter/increment/testbucket/mycounter/-20
+ok
+$ curl localhost:3000/counter/read/testbucket/mycounter
+-9
+```
+
+### Sets
+
+We also have sets! Imagine that! Let's work with the set `beatles` in the bucket `bands`.
+We need to add the band members!
+
+```
+$ curl localhost:3000/set/add/bands/beatles/john
+ok
+$ curl localhost:3000/set/add/bands/beatles/paul
+ok
+$ curl localhost:3000/set/add/bands/beatles/george
+ok
+$ curl localhost:3000/set/add/bands/beatles/ringo
+ok
+$ curl localhost:3000/set/read/bands/beatles
+["john","paul","ringo","george"]
+```
+
+Sadly, John Lennon was shot and killed in 1980, and George Harrison died of lung cancer in 2001. We need to update our records!
+```
+$ curl localhost:3000/set/remove/bands/beatles/john
+ok
+$ curl localhost:3000/set/remove/bands/beatles/george
+ok
+$ curl localhost:3000/set/read/bands/beatles
+["paul","ringo"]
+```
