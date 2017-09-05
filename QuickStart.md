@@ -116,3 +116,32 @@ ok
 $ curl localhost:3000/set/read/bands/beatles
 ["paul","ringo"]
 ```
+
+## Cleaning Up
+
+Now your computer is messy because of all the things we did. I'll help you clean things up.
+
+### REST Server and Node.JS
+
+To stop the REST Server, just `Ctrl-C` in the console.
+
+To uninstall the REST Server and its dependencies, issue `$ sudo npm uninstall -g antidote-rest-server`
+
+To uninstall all the dependencies we installed, `$ sudo npm uninstall -g iced-coffee-script`
+
+To uninstall NodeJS, please use [Google](http://www.google.com) :( there are millions of ways to install it in all the OS flavors. I refuse to cover them here.
+
+### Docker Containers
+
+If you want to just stop the containers (but keep them around):
+
+`$ docker container stop setup_antidote1_1 setup_antidote2_1`
+
+If you want to remove the containers completely (and remove the `antidote-java-tutorial` folder we used to set them up):
+
+`$ docker container rm setup_antidote1_1 setup_antidote2_1 setup_link_run_1; rm -rf antidote-java-tutorial`
+
+If you want to completely uninstall Docker:
+
+- Mac: https://docs.docker.com/docker-for-mac/#/uninstall-or-reset
+- Linux: https://docs.docker.com/engine/installation/linux/docker-ce/debian/#uninstall-docker-ce
