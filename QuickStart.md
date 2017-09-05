@@ -17,9 +17,9 @@ We will also need `git` and `curl`. On Linux, just install directly from repos (
 
 We will use Docker to simplify the deployment of an AntidoteDB instance.
 
-To download Docker, go to the [Docker website](http://docker.com).
+To download Docker, go to the [Docker website](http://docker.com). I did this tutorial using the Community Edition, version 17.06.
 
-I did this tutorial using the Community Edition, version 17.06.
+We will also need to install [Docker Compose](https://docs.docker.com/compose/install/). I used version `1.14.0`.
 
 ### NodeJS / NPM
 
