@@ -27,12 +27,6 @@ The REST Server is a NodeJS server application. To get NodeJS, go to the [NodeJS
 
 It ***should*** work with NodeJS version 5 or later, and NPM versions 3 or later. I did this tutorial using NodeJS version 8.4.0, and NPM version 5.3.0.
 
-#### NodeJS packages
-
-We will need to install a few extra packages from NodeJS in order to run the Antidote REST Server.
-
-- [IcedCoffeeScript](http://maxtaco.github.io/coffee-script/): `$ npm i -g iced-coffee-script`
-
 ## Getting a AntidoteDB Docker Image
 
 We will just steal the stuff from [Deepthi's Antidote Java Tutorial](https://github.com/SyncFree/antidote-java-tutorial):
